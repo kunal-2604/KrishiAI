@@ -1,0 +1,69 @@
+name: krishiai
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+
+  firebase_core: ^4.13.0
+  firebase_auth: ^6.5.7
+  cloud_firestore: ^6.8.0
+  firebase_messaging: ^16.5.0
+
+  http: ^1.6.0
+
+  country_picker: ^2.0.28
+  fluttertoast: ^10.0.0
+  google_fonts: ^8.2.1
+
+  path_provider: ^2.1.6
+  pin_input_text_field: ^4.5.2
+  csc_picker_plus: ^0.0.3
+
+  sleek_circular_slider: ^2.1.0
+  get: ^4.7.3
+  intl: ^0.20.3
+
+  weather: ^3.2.1
+  percent_indicator: ^4.2.5
+  pie_chart: ^5.4.0
+
+  geolocator: ^14.0.3
+  geocoding: ^5.0.0
+  permission_handler: ^11.3.1
+
+  flutter_map: ^8.3.1
+  latlong2: ^0.10.1
+
+  image_picker: ^1.2.3
+
+  http_parser: ^4.1.2
+  mime: ^2.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^4.0.0
+
+flutter_icons:
+  android: true
+  image_path: "images/newlogo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/weather/
+    - images/

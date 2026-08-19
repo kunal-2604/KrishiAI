@@ -1,0 +1,110 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Firebase
+.firebase/
+firebase.json
+android/app/google-services.json
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Android additional
+android/.gradle/
+android/local.properties
+android/gradle.properties
+
+# iOS additional
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcworkspace/xcshareddata/
+
+# Web additional
+web/build/
+web/index.html.backup
+
+# Windows additional
+windows/flutter/generated/
+
+# Linux additional
+linux/flutter/generated/
+
+# macOS additional
+macos/Flutter/ephemeral/
+macos/Pods/
+
+# Pubspec lock (optional, but recommended for libraries)
+pubspec.lock
+
+# Temporary files
+*.tmp
+*.temp
+*.swo
+
+# OS generated files additional
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Test results
+test-results/
+
+# Screenshots
+screenshots/
+
+# Local development
+local.properties
